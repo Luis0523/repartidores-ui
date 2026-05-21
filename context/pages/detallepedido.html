@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalles del Pedido - Repartidores</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Shared Style Guidance Application -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#9bd2bb",
+                    "on-tertiary-fixed-variant": "#004494",
+                    "error-container": "#ffdad6",
+                    "primary": "#002e21",
+                    "surface-container": "#eceeed",
+                    "on-tertiary-container": "#7ca8ff",
+                    "tertiary-fixed": "#d8e2ff",
+                    "on-tertiary-fixed": "#001a41",
+                    "outline-variant": "#c0c9c3",
+                    "surface-container-high": "#e6e9e8",
+                    "tertiary-fixed-dim": "#adc6ff",
+                    "on-background": "#191c1c",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#77dc7c",
+                    "on-primary": "#ffffff",
+                    "background": "#f8faf9",
+                    "inverse-primary": "#9bd2bb",
+                    "secondary": "#006e22",
+                    "primary-fixed": "#b7eed6",
+                    "surface-tint": "#346855",
+                    "on-surface-variant": "#404944",
+                    "on-surface": "#191c1c",
+                    "inverse-on-surface": "#eff1f0",
+                    "secondary-container": "#90f692",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005317",
+                    "surface-bright": "#f8faf9",
+                    "tertiary-container": "#003b82",
+                    "on-primary-container": "#7eb39d",
+                    "tertiary": "#002659",
+                    "surface-variant": "#e1e3e2",
+                    "on-primary-fixed-variant": "#19503e",
+                    "surface-container-low": "#f2f4f3",
+                    "primary-container": "#0c4635",
+                    "on-secondary-fixed": "#002105",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#007324",
+                    "surface": "#f8faf9",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#93f995",
+                    "surface-container-highest": "#e1e3e2",
+                    "outline": "#707974",
+                    "surface-dim": "#d8dad9",
+                    "inverse-surface": "#2e3131",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#002117"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "stack-lg": "24px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "8px",
+                    "gutter-mobile": "12px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "label-md": ["JetBrains Mono"],
+                    "headline-lg-mobile": ["Manrope"],
+                    "headline-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-scrim {
+        background-color: rgba(0, 46, 33, 0.4); /* Forest Green tint for focus */
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopAppBar - Mapped from JSON -->
+<header class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container shadow-md docked full-width top-0 z-40">
+<div class="flex justify-between items-center w-full px-margin-mobile h-12">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined cursor-pointer hover:bg-primary-container/20 p-2 rounded-full transition-all active:opacity-80 active:scale-95">menu</span>
+<h1 class="font-headline-md text-headline-md-mobile font-bold text-on-primary">Repartidores</h1>
+</div>
+<span class="font-label-md text-label-md bg-primary-container/30 px-3 py-1 rounded-full">ID: 3</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-margin-mobile pt-stack-lg pb-24 relative">
+<!-- Background Order Context (Hidden mostly by modal as per requirements) -->
+<div class="opacity-30 pointer-events-none">
+<h2 class="font-headline-sm text-headline-sm mb-stack-md text-on-surface-variant">Pedidos disponibles</h2>
+<div class="bg-surface-container-lowest p-stack-md rounded-xl border border-outline-variant shadow-md">
+<div class="flex justify-between items-start mb-stack-sm">
+<div>
+<p class="font-headline-sm text-headline-sm">Restaurante Luis Colop</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Efectivo</p>
+</div>
+<p class="font-headline-md text-headline-md text-secondary">$15.00</p>
+</div>
+<div class="flex gap-stack-sm mt-stack-md">
+<div class="flex-1 py-3 text-center rounded-lg border border-outline font-label-md">Ver detalles</div>
+<div class="flex-1 py-3 text-center rounded-lg bg-secondary text-on-secondary font-label-md">Aceptar</div>
+</div>
+</div>
+</div>
+<!-- Detail Modal Overlay - THE CORE TASK -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4">
+<!-- Scrim -->
+<div class="absolute inset-0 bg-scrim backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+<!-- Modal Container (Level 2 Elevation) -->
+<div class="relative bg-surface-container-lowest w-full max-w-md rounded-xl shadow-2xl overflow-hidden border border-outline-variant animate-in fade-in zoom-in duration-300">
+<!-- Modal Header -->
+<div class="p-6 border-b border-outline-variant/30 flex justify-between items-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Detalles del pedido</h2>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" onclick="closeModal()">close</span>
+</div>
+<!-- Modal Content: Bento-style data grid -->
+<div class="p-6 space-y-4">
+<!-- Business Info -->
+<div class="bg-surface-container-low p-4 rounded-lg flex items-start gap-4">
+<div class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Negocio</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">Restaurante Luis Colop</p>
+</div>
+</div>
+<!-- Delivery Address -->
+<div class="bg-surface-container-low p-4 rounded-lg flex items-start gap-4">
+<div class="bg-secondary text-on-secondary w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined">home_pin</span>
+</div>
+<div class="w-full">
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Dirección entrega</p>
+<p class="font-body-lg text-body-lg text-on-surface font-semibold">casa</p>
+<div class="mt-stack-sm h-32 rounded-lg bg-surface-variant overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A high-contrast professional digital map interface showing a pinpoint in a clean urban neighborhood. The map design uses the brand forest green for markers and a soft gray and mint color palette for streets and parks. The lighting is bright and clear, emphasizing utility and rapid navigation for a delivery driver." data-location="Guatemala City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjt7cOreUIfnc0_M3icLtbUXWORiM8WY88Z_f04jStf80P9dNKC16arYPe59180fS5SN--Fo-h7sl-9coV7P53dYB1RNUyb6G1rN2Iw3xiO-XLsBInm0HI0JyLnyHUl6Hd4bmx2K6rMKPAzyolFi9vzjUxeZzj0l9_IuCxCt9zq2B3MWkpBjuL9NGPcpGHddzMquk-obbxilHzIaFmv8-aiyzzRJso_8v45UksqiD5zeUY0ddvs-WUr3_9OZ80nTPOVHY2cRn-2TM"/>
+</div>
+</div>
+</div>
+<!-- Financial Details: Horizontal Bento Split -->
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="bg-surface-container-low p-4 rounded-lg">
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Monto</p>
+<p class="font-headline-md text-headline-md text-on-surface">$80.00</p>
+</div>
+<div class="bg-secondary-container p-4 rounded-lg">
+<p class="font-label-md text-label-md text-on-secondary-container uppercase tracking-wider">Tarifa</p>
+<p class="font-headline-md text-headline-md text-secondary font-extrabold">$15.00</p>
+</div>
+</div>
+<!-- Payment Method -->
+<div class="bg-surface-container-low p-4 rounded-lg flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Método pago</p>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Efectivo</p>
+</div>
+</div>
+<!-- Modal Actions -->
+<div class="p-6 pt-2">
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-headline-sm flex items-center justify-center shadow-lg active:scale-95 transition-transform" onclick="closeModal()">
+                        Cerrar
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar - Mapped from JSON -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 pb-safe bg-surface-container-lowest shadow-lg rounded-t-xl border-t border-outline-variant">
+<!-- Pedidos Tab (Inactive in this context but semantic choice based on user viewing details of a potential "Pedido") -->
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 hover:bg-surface-container-high w-full h-full cursor-pointer transition-colors">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">Pedidos</span>
+</div>
+<!-- Activo Tab (Active state determination - user is viewing a details modal which usually sits within the active list or flow) -->
+<div class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim font-bold hover:bg-surface-container-high w-full h-full cursor-pointer transition-transform active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-label-md text-label-md">Activo</span>
+</div>
+</nav>
+<script>
+        function closeModal() {
+            const modal = document.querySelector('.animate-in');
+            const overlay = document.querySelector('.bg-scrim');
+            
+            modal.classList.remove('fade-in', 'zoom-in');
+            modal.classList.add('fade-out', 'zoom-out', 'opacity-0', 'scale-95');
+            overlay.classList.add('opacity-0');
+            
+            setTimeout(() => {
+                modal.parentElement.style.display = 'none';
+            }, 300);
+        }
+
+        // Add micro-interaction: subtle button pulse
+        const mainBtn = document.querySelector('button');
+        mainBtn.addEventListener('mousedown', () => {
+            mainBtn.classList.add('opacity-80');
+        });
+        mainBtn.addEventListener('mouseup', () => {
+            mainBtn.classList.remove('opacity-80');
+        });
+    </script>
+</body></html>
